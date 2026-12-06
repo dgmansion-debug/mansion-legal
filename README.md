@@ -17,7 +17,6 @@ Open the files in any text editor and replace:
 | Placeholder | Replace with |
 |---|---|
 | `[YOUR SUPPORT EMAIL]` | Your dedicated support email, for example `mansionofwhispers.support@gmail.com` |
-| `[YOUR SUPPORT FORM URL]` | Your Google Form, Tally, or other contact-form URL |
 | `[YOUR JURISDICTION]` | Your country/state for the Terms governing-law section |
 | `Nephalem Works` | Your legal name or studio name, if different |
 
@@ -93,7 +92,7 @@ Store consoles:
 - Do not leave `example.com` or `[YOUR ...]` placeholders in the published pages.
 - Do not use a private GitHub repository for free GitHub Pages.
 - Do not put your personal email on the public pages. Use a dedicated support
-  address or a contact form.
+  address.
 - Google Play displays your developer contact email publicly. A dedicated
   support email is strongly recommended.
 - Cloud Save creates a pseudonymous Firebase account. Google Play may require an
